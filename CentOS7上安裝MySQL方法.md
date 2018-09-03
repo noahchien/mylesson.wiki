@@ -19,3 +19,14 @@
 
 ## 進入MySQL
 1. `mysql -u root -p`
+
+## 讓MySQL可以遠端登入
+MySQL初始設定Root只能在localhost登入
+如果有需要修改設定 請依照下面輸入
+
+`mysql -u root -p`
+Enter password:
+ 
+`mysql> GRANT ALL ON *.* to root@'xxx.xxx.xxx.xxx' IDENTIFIED BY 'new-password';`
+`mysql> FLUSH PRIVILEGES;`
+`mysql> quit`
